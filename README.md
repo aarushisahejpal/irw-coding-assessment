@@ -13,7 +13,7 @@ you may use ai tools (chatgpt, claude, copilot, etc.) for any part of this asses
 
 ## submission requirements
 
-you will submit your work via a **public github repository** that you create. your repository should include:
+you will submit your work via a **private github repository** that you create. your repository should include:
 
 1. **your code** (python or r, commented and runnable)
 2. **1-2 visualizations** as png or pdf files in a `visualizations/` folder
@@ -28,7 +28,7 @@ you will submit your work via a **public github repository** that you create. yo
    - link to your data source
 7. **at least 2-3 commits** showing your work progression (not just one at the end)
 
-the repository needs to be public so we can access it for evaluation. after we complete our review, you can make it private or delete it if you prefer. we'll let you know when we're done!
+keep the repository private and invite github user **aarushisahejpal** as a collaborator (repo settings, then collaborators, then add people) so we can review it. after we complete our review, you can remove us or delete the repo if you prefer. we'll let you know when we're done!
 
 **final submission:** email us your github repository url
 
@@ -123,6 +123,7 @@ before submitting, make sure your repository includes:
 - [ ] updated `README.md` with your name, project description, setup instructions and package requirements
 - [ ] at least 2-3 commits showing your work progression
 - [ ] all changes pushed to github
+- [ ] github user aarushisahejpal invited as a collaborator
 
 **submit by emailing us your github repository url.**
 
