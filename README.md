@@ -5,6 +5,14 @@ you may complete this in either **python** or **r**.
 
 ---
 
+## using ai tools
+
+you may use ai tools (chatgpt, claude, copilot, etc.) for any part of this assessment. we just want to see how you use them. keep a log as you go (see `ai_log.md` below), and part 5 asks you to check an ai tool's work against your own.
+
+if you don't use ai tools for parts 1-4, that's fine too. say so in your log.
+
+---
+
 ## submission requirements
 
 you will submit your work via a **public github repository** that you create. your repository should include:
@@ -19,7 +27,9 @@ you will submit your work via a **public github repository** that you create. yo
    - instructions on how to run your code
    - list of required packages/libraries
    - link to your data source
-6. **at least 2-3 commits** showing your work progression (not just one at the end)
+6. **an ai log** as a markdown file named `ai_log.md`
+7. **an ai check** as a markdown file named `ai_check.md` (part 5)
+8. **at least 2-3 commits** showing your work progression (not just one at the end)
 
 **final submission:** email us your github repository url
 
@@ -102,6 +112,33 @@ browse [opendata.dc.gov](https://opendata.dc.gov) and choose any other dataset t
 
 ---
 
+### part 5: check the ai
+
+**11. ask an ai tool 2-3 factual questions about your dataset**, the kind of thing a reporter might want to put in a story. for example: "which ward had the most rodent complaints in 2025?" or "how many building permits were issued in january?" give the tool whatever you think is fair (a description of the data, a sample, or the file itself if it accepts uploads).
+
+**12. answer the same questions with your own code**, then write a short note (150-300 words) covering:
+- the questions you asked and what the ai said (paste or summarize its answers)
+- what your code found
+- where the ai was right, wrong, or confidently made something up
+- what you would trust it for next time, and what you wouldn't
+
+**13. short answer (100-200 words, no code needed):** say you had to sort a messy free-text field in your dataset (like a description or notes column) into a handful of categories, and you used an ai tool to do it across thousands of rows. how would you check whether it did a good job before using the results in a story?
+
+**save 12 and 13 as `ai_check.md`**. put the code for part 5 in your main code file or a separate one.
+
+---
+
+## ai log
+
+**keep `ai_log.md` as you go.** for each time an ai tool meaningfully helped (or tried to), note:
+- what you asked it (a short summary is fine, no need to paste whole conversations)
+- what it got wrong or what you had to change
+- anything you decided not to use, and why
+
+a few bullet points per part is plenty. we're interested in your judgment, not the volume.
+
+---
+
 ## final submission checklist
 
 before submitting, make sure your repository includes:
@@ -110,6 +147,8 @@ before submitting, make sure your repository includes:
 - [ ] 1-3 visualization files in `visualizations/` folder
 - [ ] `findings.md` with your findings (300-500 words)
 - [ ] `methodology.md` with methodology note (200-300 words)
+- [ ] `ai_check.md` with your part 5 note and short answer
+- [ ] `ai_log.md` with your ai log
 - [ ] updated `README.md` with your name, project description, setup instructions and package requirements
 - [ ] at least 2-3 commits showing your work progression
 - [ ] all changes pushed to github
